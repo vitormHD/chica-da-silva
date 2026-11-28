@@ -1,0 +1,23 @@
+PROJETO: CHICA DA SILVA — 3 PÁGINAS COM ÁUDIO E TRANSCRIÇÃO
+
+ARQUIVOS
+- index.html: página inicial com links para as três partes.
+- parte1.html, parte2.html, parte3.html: páginas individuais.
+- audio/: arquivos de áudio correspondentes.
+- css/style.css: estilos do site.
+
+COMO TESTAR
+1. Extraia a pasta do ZIP.
+2. Abra index.html no navegador.
+3. Entre em cada parte e teste o player e o botão “Ler transcrição”.
+
+COMO PUBLICAR GRATUITAMENTE
+Opção simples: GitHub Pages (requer conta gratuita no GitHub).
+1. Crie um repositório público no github.com.
+2. Envie todos os arquivos e pastas mantendo a estrutura.
+3. No repositório, entre em Settings > Pages.
+4. Em Build and deployment, escolha Deploy from a branch; selecione main e / (root); salve.
+5. Aguarde a publicação. O GitHub mostrará o endereço público do site.
+
+Depois de publicado, gere um QR Code para index.html (página inicial) ou para cada parte, se quiser três QR Codes individuais.
+Os arquivos de áudio precisam continuar na pasta audio e o CSS na pasta css.
